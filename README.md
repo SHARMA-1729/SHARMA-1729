@@ -4,13 +4,14 @@
 <img align="right" alt="coding gif" width="400" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif"
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=sharma-1729&label=Profile%20views&color=0e75b6&style=flat" alt="sharma-1729" /> </p>
 
-- 🔭 I’m currently working on [weebster](https://rec-1104.github.io/Hackbyte-weebster1/)
+🔭 Currently building full-stack and AI-powered web applications using the MERN stack and modern frontend tools.
 
-- 🌱 I’m currently learning **Reactjs,Tailwind Css and Nodejs**
+🌱 Actively working with **React.js, Next.js, Tailwind CSS, Node.js, Express.js**, and databases like **MongoDB & PostgreSQL**, while strengthening backend performance and system design skills.
 
-- 💬 Ask me about **Reactjs**
+💬 Ask me about **React.js, MERN stack, REST APIs, backend optimization, Docker, and full-stack project architecture**.
 
-- 📫 How to reach me **sharma9310175627@gmail.com**
+📫 Reach me at **sharmasaurav9310@gmail.com**
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
