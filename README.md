@@ -102,19 +102,17 @@ An AI-powered web application integrating GPT capabilities into a modern user in
 
 **Technologies:** React.js, Tailwind CSS, GPT API.
 
-Repository: ADD_GALAXY_GPT_REPOSITORY_LINK
 
 ### 3. Reunify
 A face recognition application demonstrating computer vision and application development.
 
-Repository: ADD_REUNIFY_REPOSITORY_LINK
+Repository: https://reunify-pearl.vercel.app/
 
 ### 4. Food Delivery Application
 A full-stack food delivery website developed as part of internship experience.
 
 **Technologies:** React.js, JavaScript and Firebase.
 
-Repository: ADD_FOOD_DELIVERY_REPOSITORY_LINK
 
 ---
 
