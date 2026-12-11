@@ -95,23 +95,22 @@ A hands-on security project focused on authentication, authorization and securin
 
 **Technologies:** Java, Spring Boot, Python, Auth0, JWT, NeMo Guardrails.
 
-Repository: ADD_SECURENOVA_REPOSITORY_LINK
+Repository: https://github.com/SHARMA-1729/SecureNova
 
-### 2. Galaxy GPT
+### 2. MovieCinema-GPT
 An AI-powered web application integrating GPT capabilities into a modern user interface.
 
 **Technologies:** React.js, Tailwind CSS, GPT API.
+
+Repository: https://github.com/SHARMA-1729/MovieCinema-GPT
+
 
 
 ### 3. Reunify
 A face recognition application demonstrating computer vision and application development.
 
-Repository: https://reunify-pearl.vercel.app/
+Repository: https://github.com/SHARMA-1729/Reunify
 
-### 4. Food Delivery Application
-A full-stack food delivery website developed as part of internship experience.
-
-**Technologies:** React.js, JavaScript and Firebase.
 
 
 ---
